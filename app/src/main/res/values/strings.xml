@@ -1,6 +1,0 @@
-<resources>
-    <string name="app_name">Prototype2</string>
-    <string name="prenom">Prénom</string>
-    <string name="ajouter">Ajouter</string>
-    <string name="liste_des_prenoms">Liste des prénoms</string>
-</resources>
